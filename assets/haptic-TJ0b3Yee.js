@@ -1,0 +1,1 @@
+var e=`zcube:solved`,t=t=>{typeof window<`u`&&t>0&&dispatchEvent(new CustomEvent(e,{detail:{steps:t}}))},n=typeof matchMedia==`function`&&matchMedia(`(pointer: coarse)`).matches;function r(e){if(n&&typeof navigator<`u`&&`vibrate`in navigator)try{navigator.vibrate(e)}catch{}}export{e as n,t as r,r as t};

@@ -1,0 +1,1 @@
+var e=`/zcube/assets/5001-_F_rQZx6.glb`;export{e as default};

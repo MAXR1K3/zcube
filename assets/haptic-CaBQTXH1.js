@@ -1,0 +1,1 @@
+var e=typeof matchMedia==`function`&&matchMedia(`(pointer: coarse)`).matches;function t(t){if(e&&typeof navigator<`u`&&`vibrate`in navigator)try{navigator.vibrate(t)}catch{}}export{t};

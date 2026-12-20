@@ -1,0 +1,1 @@
+var e=`/assets/3064-LPgOXUVC.glb`;export{e as default};

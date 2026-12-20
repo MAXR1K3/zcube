@@ -1,0 +1,1 @@
+var e=`/assets/3002-Bq3QrwIr.glb`;export{e as default};

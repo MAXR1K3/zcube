@@ -1,0 +1,1 @@
+var e=`/assets/ZCBT10-80TVdRtE.glb`;export{e as default};

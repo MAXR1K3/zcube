@@ -1,0 +1,1 @@
+var e=`/assets/2006-DJ2-ws76.glb`;export{e as default};

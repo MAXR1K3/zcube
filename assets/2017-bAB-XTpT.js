@@ -1,0 +1,1 @@
+var e=`/assets/2017-CQCPQiBQ.glb`;export{e as default};

@@ -1,0 +1,1 @@
+var e,t=!1;function n(){if(e!==void 0)return e;try{(e=!!document.createElement(`canvas`).getContext(`webgl2`,{failIfMajorPerformanceCaveat:!0}))||(t=e=!!document.createElement(`canvas`).getContext(`webgl2`))}catch{e=!1}return e}var r=()=>(n(),t),i=()=>Math.min(devicePixelRatio,r()?1:2);export{n as hasWebGL,r as lowGL,i as pixelRatio};

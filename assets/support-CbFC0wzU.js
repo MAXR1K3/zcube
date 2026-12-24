@@ -1,0 +1,1 @@
+export{t as hasWebGL}from"./support-hbampYKd.js";

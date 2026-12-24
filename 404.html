@@ -7,6 +7,14 @@
     <meta name="theme-color" content="#141729" />
     <link rel="icon" href="/favicon.svg" />
     <script>
+      // 深浅色：赶在页面画出来之前定好，打开时不会先闪一下白。规则在 src/lib/look.ts，两边要一致
+      (function () {
+        var v = 'auto';
+        try { v = localStorage.getItem('zcube.look') || 'auto'; } catch (e) {}
+        if (v === 'dark' || (v !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.dataset.mode = 'dark';
+      })();
+    </script>
+    <script>
       // 回头客（这台设备上登录过或下过单）进站落在首页时，直接去商店页。赶在页面画出来之前做，展示首页不会闪一下。
       // 只管这次访问打开的第一页：站内再点标志或“首页”仍然看展示首页。说明见 src/lib/returning.ts
       (function () {
@@ -24,22 +32,22 @@
       })();
     </script>
     <meta name="robots" content="noindex" />
-    <script type="module" crossorigin src="/assets/main-C4bZ79OT.js"></script>
+    <script type="module" crossorigin src="/assets/main-D_ijLCX-.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/motion-CN8RkJJi.js">
     <link rel="modulepreload" crossorigin href="/assets/cube-xIVNllcs.js">
     <link rel="modulepreload" crossorigin href="/assets/badgeArt-B_V9B-uu.js">
-    <link rel="modulepreload" crossorigin href="/assets/tokens-Bv2wMU1N.js">
+    <link rel="modulepreload" crossorigin href="/assets/tokens-KmNcry6D.js">
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-BX4g8YCu.js">
     <link rel="modulepreload" crossorigin href="/assets/notation-B32XfoMW.js">
-    <link rel="modulepreload" crossorigin href="/assets/engrave-Ec4pNwwU.js">
+    <link rel="modulepreload" crossorigin href="/assets/engrave-B9m8rHC-.js">
     <link rel="modulepreload" crossorigin href="/assets/sound-C5tbfr1Z.js">
     <link rel="modulepreload" crossorigin href="/assets/hold-E2LwpJJC.js">
     <link rel="modulepreload" crossorigin href="/assets/haptic-CaBQTXH1.js">
-    <link rel="modulepreload" crossorigin href="/assets/wordmark-BVyOqGBn.js">
+    <link rel="modulepreload" crossorigin href="/assets/wordmark-LtoCSaNC.js">
     <link rel="modulepreload" crossorigin href="/assets/cubestate-5XYtoDVV.js">
     <link rel="modulepreload" crossorigin href="/assets/hero-wf-fo80B.js">
-    <link rel="stylesheet" crossorigin href="/assets/engrave-C2RZKzi4.css">
-    <link rel="stylesheet" crossorigin href="/assets/main-B5WDTJ-e.css">
+    <link rel="stylesheet" crossorigin href="/assets/engrave-DRpVqhSA.css">
+    <link rel="stylesheet" crossorigin href="/assets/main-Crfcn8Ea.css">
   </head>
   <body>
     <div id="root"></div>

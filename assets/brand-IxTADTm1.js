@@ -1,0 +1,1 @@
+var e={name:`zcube`,nameZh:`有魔有样`,domain:`zcubestudio.com`,slug:`zcube`,orderPrefix:`ZC`,icon:`/favicon.svg`,logo:null};export{e as t};

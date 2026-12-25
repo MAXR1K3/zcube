@@ -1,0 +1,1 @@
+export{t as hasWebGL,n as lowGL,r as pixelRatio}from"./support-hbampYKd.js";

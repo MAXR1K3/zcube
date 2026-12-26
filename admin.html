@@ -7,7 +7,15 @@
     <meta name="robots" content="noindex" />
     <meta name="theme-color" content="#141729" />
     <link rel="icon" href="/favicon.svg" />
-    <script type="module" crossorigin src="/assets/admin-2yIelu9l.js"></script>
+    <script>
+      // 深浅色：赶在页面画出来之前定好，打开时不会先闪一下白。规则在 src/lib/look.ts，两边要一致
+      (function () {
+        var v = 'auto';
+        try { v = localStorage.getItem('zcube.look') || 'auto'; } catch (e) {}
+        if (v === 'dark' || (v !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.dataset.mode = 'dark';
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/admin-hAnV9vLu.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-Dgiprwaq.js">
     <link rel="modulepreload" crossorigin href="/assets/motion-BlbnzXZR.js">
     <link rel="modulepreload" crossorigin href="/assets/brand-IxTADTm1.js">
@@ -18,11 +26,11 @@
     <link rel="modulepreload" crossorigin href="/assets/preload-helper-BX4g8YCu.js">
     <link rel="modulepreload" crossorigin href="/assets/my-D0zWBwfw.js">
     <link rel="modulepreload" crossorigin href="/assets/notation-B32XfoMW.js">
-    <link rel="modulepreload" crossorigin href="/assets/engrave-BFU3yu7t.js">
+    <link rel="modulepreload" crossorigin href="/assets/engrave-Brm-xrUQ.js">
     <link rel="modulepreload" crossorigin href="/assets/video-RWR_hZu7.js">
     <link rel="modulepreload" crossorigin href="/assets/badgeArt-DvhjQiPW.js">
     <link rel="stylesheet" crossorigin href="/assets/engrave-D8OQoo9U.css">
-    <link rel="stylesheet" crossorigin href="/assets/admin-A1pY3alI.css">
+    <link rel="stylesheet" crossorigin href="/assets/admin-DNNHZ3dl.css">
   </head>
   <body>
     <div id="admin"></div>

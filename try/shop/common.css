@@ -1,0 +1,22 @@
+@font-face{font-family:Host;src:url(f/host.woff2) format('woff2');font-weight:300 800}
+@font-face{font-family:Hei;src:url(f/hei-400.woff2) format('woff2');font-weight:400}
+@font-face{font-family:Hei;src:url(f/hei-500.woff2) format('woff2');font-weight:500}
+@font-face{font-family:Hei;src:url(f/hei-700.woff2) format('woff2');font-weight:700}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;margin:0;padding:0}
+:root{--ink:#141729;--soft:#5c6272;--blue:#1c5fd4;--edge:#0f3d96;--top:47px;--foot:34px;--out:cubic-bezier(.2,.8,.2,1);--click:cubic-bezier(.3,1.35,.5,1)}
+html,body{height:100%;overflow:hidden;overflow:clip;background:#fff}
+body{font:400 15px/1.45 Host,Hei,'PingFang SC','Noto Sans SC',sans-serif;color:var(--ink);-webkit-font-smoothing:antialiased;user-select:none;-webkit-user-select:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:inherit}
+button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+img,svg,canvas{display:block}h1,h2,h3{font:inherit}
+.num{font-variant-numeric:tabular-nums}
+#app{position:relative;height:100%;overflow:hidden;overflow:clip}
+.scroll{position:absolute;inset:0;overflow:hidden auto;scrollbar-width:none;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.scroll::-webkit-scrollbar,.x::-webkit-scrollbar{display:none}.x{overflow:auto hidden;scrollbar-width:none;overscroll-behavior-x:contain}
+.status{position:absolute;inset:0 0 auto;height:var(--top);z-index:75;pointer-events:none;display:flex;align-items:center;justify-content:space-between;padding:9px 27px 0 33px;font:600 16px/1 Host}
+.status svg{height:12px}
+.homebar{position:absolute;left:50%;bottom:8px;width:134px;height:5px;margin-left:-67px;border-radius:3px;background:currentColor;z-index:90;pointer-events:none}
+.obj{position:relative;display:block;overflow:visible}.obj img{position:absolute;max-width:none;pointer-events:none}
+.obj.mul img{mix-blend-mode:multiply}.obj.cov{overflow:hidden}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}

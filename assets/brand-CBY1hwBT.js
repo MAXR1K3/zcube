@@ -1,0 +1,1 @@
+var e={name:`ODDMETRY`,nameZh:`有魔有样`,domain:`oddmetry.co`,slug:`oddmetry`,orderPrefix:`ME`,icon:`/brand/icon-dot.svg`,logo:{light:`/brand/wordmark.svg`,dark:`/brand/wordmark-dark.svg`},mark:{light:`/brand/seal.svg`,dark:`/brand/seal-dark.svg`}};export{e as t};
